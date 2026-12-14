@@ -124,7 +124,7 @@
         </p>
 
         <img class="map-image"
-             src="map1_income_vs_spending.png"
+             src="download.png"
              alt="Median household income and consumer spending map">
     </section>
 
