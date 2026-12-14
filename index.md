@@ -152,7 +152,7 @@
         </p>
 
         <img class="map-image"
-             src="scatterplot.png"
+             src"download.png""
              alt="Scatterplot of out-of-state customer share and weekend spending share">
     </section>
 
