@@ -1,4 +1,5 @@
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -18,18 +19,18 @@
             background: #183b4e;
             color: white;
             text-align: center;
-            padding: 30px 20px;
+            padding: 24px 20px;
         }
 
         header h1 {
-            font-size: 29px;
+            font-size: 26px;
             margin: 0 0 8px;
         }
 
         header h2 {
-            font-size: 16px;
+            font-size: 15px;
             font-weight: normal;
-            margin: 0 0 15px;
+            margin: 0 0 12px;
         }
 
         header p {
@@ -79,6 +80,24 @@
             color: white;
             font-size: 13px;
         }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 15px 10px;
+            }
+
+            section {
+                padding: 16px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+
+            iframe {
+                height: 600px;
+            }
+        }
     </style>
 </head>
 
@@ -86,7 +105,6 @@
 
 <header>
     <h1>Carrying the Tourism Economy</h1>
-
     <h2>Out-of-State Visitors and Consumer Spending Across the New Jersey Shore</h2>
 
     <p><strong>Muhammad Zaid</strong></p>
@@ -124,7 +142,7 @@
         </p>
 
         <img class="map-image"
-             src="download.png"
+             src="map1_income_vs_spending.png"
              alt="Median household income and consumer spending map">
     </section>
 
@@ -178,8 +196,8 @@
         </p>
 
         <img class="map-image"
-             src="download%20(2).png"
-             alt="Scatterplot of out-of-state customer share and weekend spending share">
+             src="download.png"
+             alt="Scatterplot of out-of-state customer share and weekend spending">
     </section>
 
     <section>
@@ -225,8 +243,3 @@
 </body>
 </html>
 
-    Muhammad Zaid | Command-Line GIS | Dr. Will Payne
-</footer>
-
-</body>
-</html>
