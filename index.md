@@ -2,9 +2,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carrying the Tourism Economy</title>
+    # Carrying the Tourism Economy
+
+### Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
+
+**Muhammad Zaid**  
+Command-Line GIS | Dr. Will Payne
+
+---
 
     <style>
         body {
