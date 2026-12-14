@@ -1,6 +1,4 @@
 
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -20,23 +18,23 @@
             background: #183b4e;
             color: white;
             text-align: center;
-            padding: 55px 20px;
+            padding: 30px 20px;
         }
 
         header h1 {
-            font-size: 36px;
-            margin: 0 0 12px;
+            font-size: 29px;
+            margin: 0 0 8px;
         }
 
         header h2 {
-            font-size: 19px;
+            font-size: 16px;
             font-weight: normal;
-            margin: 0 0 25px;
+            margin: 0 0 15px;
         }
 
         header p {
-            margin: 5px;
-            font-size: 15px;
+            margin: 3px;
+            font-size: 13px;
         }
 
         main {
@@ -119,8 +117,10 @@
         <h2>Map 1: Household Income and Consumer Spending</h2>
 
         <p>
-            This map examines the relationship between municipal
+            This map examines geographic differences in municipal
             median household income and total consumer spending.
+            It provides a spatial overview of how economic conditions
+            and consumer activity vary across municipalities.
         </p>
 
         <img class="map-image"
@@ -129,12 +129,36 @@
     </section>
 
     <section>
+        <h2>Scatterplot 1: Household Income and Consumer Spending</h2>
+
+        <p>
+            This scatterplot examines the relationship between
+            municipal median household income and total consumer
+            spending. Each point represents a municipality, while
+            the fitted line illustrates the estimated linear
+            relationship from the OLS regression.
+        </p>
+
+        <img class="map-image"
+             src="download%20(1).png"
+             alt="OLS scatterplot of median household income and total consumer spending">
+
+        <p>
+            The regression does not identify a statistically
+            significant relationship between median household
+            income and total consumer spending (R-squared = 0.001;
+            p-value = 0.443).
+        </p>
+    </section>
+
+    <section>
         <h2>Map 2: Weekend and Out-of-State Spending Patterns</h2>
 
         <p>
             This map explores the geographic distribution of weekend
             spending and the share of customers originating outside
-            New Jersey.
+            New Jersey. It highlights differences in spending patterns
+            and visitor composition across municipalities.
         </p>
 
         <img class="map-image"
@@ -143,16 +167,18 @@
     </section>
 
     <section>
-        <h2>Scatterplot: Out-of-State Customers and Weekend Spending</h2>
+        <h2>Scatterplot 2: Out-of-State Customers and Weekend Spending</h2>
 
         <p>
             This scatterplot examines the relationship between the
             share of out-of-state customers and the share of weekend
-            spending across municipalities.
+            spending across municipalities. It provides an additional
+            perspective on how visitor composition relates to
+            temporal spending patterns.
         </p>
 
         <img class="map-image"
-             src"download.png""
+             src="download%20(2).png"
              alt="Scatterplot of out-of-state customer share and weekend spending share">
     </section>
 
@@ -161,9 +187,10 @@
 
         <p>
             Explore monthly variations in consumer spending across
-            New Jersey municipalities. Use the month slider and
-            municipality pop-ups to examine spending totals,
-            weekend spending, and customer origins.
+            New Jersey municipalities throughout 2025. Use the month
+            slider to examine changes over time and select individual
+            municipalities to view spending totals, weekday and weekend
+            spending, and in-state and out-of-state customer statistics.
         </p>
 
         <iframe src="interactive_map.html"
@@ -192,6 +219,12 @@
 </main>
 
 <footer>
+    Muhammad Zaid | Command-Line GIS | Dr. Will Payne
+</footer>
+
+</body>
+</html>
+
     Muhammad Zaid | Command-Line GIS | Dr. Will Payne
 </footer>
 
