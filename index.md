@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Carrying the Tourism Economy</title>
 
     <style>
@@ -29,33 +28,27 @@
             border-radius: 8px;
         }
 
-        h2 {
-            color: #183b4e;
-        }
-
-        .project-title {
+        h1 {
             color: #183b4e;
             font-size: 30px;
             margin: 0 0 5px;
         }
 
+        h2 {
+            color: #183b4e;
+            margin-top: 0;
+        }
+
         .project-subtitle {
-            color: #526875;
-            font-size: 17px;
+            font-size: 18px;
             font-weight: normal;
             margin: 0 0 10px;
         }
 
-        .project-credit {
-            font-size: 13px;
-            color: #647780;
+        .credit {
+            font-size: 14px;
+            color: #596970;
             margin-bottom: 20px;
-        }
-
-        hr {
-            border: 0;
-            border-top: 1px solid #dce2e5;
-            margin: 20px 0;
         }
 
         .map-image {
@@ -92,15 +85,13 @@
 
     <!-- PROJECT TITLE AND OVERVIEW -->
     <section>
-        <h1 class="project-title">
-            Carrying the Tourism Economy
-        </h1>
+        <h1>Carrying the Tourism Economy</h1>
 
-        <h2 class="project-subtitle">
+        <p class="project-subtitle">
             Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
-        </h2>
+        </p>
 
-        <p class="project-credit">
+        <p class="credit">
             Muhammad Zaid | Command-Line GIS | Dr. Will Payne
         </p>
 
@@ -109,17 +100,18 @@
         <h2>Project Overview</h2>
 
         <p>
-            Tourism plays an important role in the New Jersey Shore's
-            local economy. This project examines geographic differences
-            in consumer spending, the contribution of out-of-state
-            customers, and variations in spending patterns across
-            municipalities.
+            This project examines consumer spending patterns across New Jersey
+            municipalities during 2025, with particular attention to the
+            relationship between local household income, weekend spending,
+            and customers visiting from outside the state.
         </p>
 
         <p>
-            Using aggregated consumer spending data from Dewey Data,
-            alongside Census socioeconomic data, the analysis explores
-            how spending patterns vary geographically and temporally.
+            Using aggregated consumer spending data and American Community
+            Survey information, the analysis explores how spending varies
+            geographically and temporally across municipalities. Static maps,
+            statistical visualizations, and an interactive monthly map are
+            used to investigate these patterns.
         </p>
     </section>
 
@@ -129,16 +121,16 @@
         <h2>Map 1: Household Income and Consumer Spending</h2>
 
         <p>
-            This map shows the geographic distribution of median
-            household income and total consumer spending across
-            New Jersey municipalities. It provides a spatial overview
-            of how economic conditions and consumer activity vary
-            across the state.
+            This map shows the geographic distribution of median household
+            income and total consumer spending across New Jersey municipalities.
+            It provides a spatial overview of how economic conditions and
+            consumer activity vary across the state.
         </p>
 
-        <img class="map-image"
-             src="download.png"
-             alt="Map of household income and consumer spending">
+        <img
+            src="map%201.png"
+            alt="Map 1: Household Income and Consumer Spending"
+            class="map-image">
     </section>
 
 
@@ -147,22 +139,23 @@
         <h2>Scatterplot 1: Household Income and Consumer Spending</h2>
 
         <p>
-            This scatterplot examines the relationship between
-            municipal median household income and total consumer
-            spending. Each point represents a municipality, while
-            the fitted line illustrates the estimated linear
-            relationship from the OLS regression.
+            This scatterplot examines the relationship between municipal
+            median household income and total consumer spending. Each point
+            represents a municipality, while the fitted regression line
+            illustrates the overall linear relationship.
         </p>
 
-        <img class="map-image"
-             src="download%20(1).png"
-             alt="OLS scatterplot of median household income and total consumer spending">
+        <img
+            src="download%20(1).png"
+            alt="Scatterplot 1: Household Income and Consumer Spending"
+            class="map-image">
 
         <p>
-            The regression does not identify a statistically
-            significant relationship between median household
-            income and total consumer spending (R-squared = 0.001;
-            p-value = 0.443).
+            The OLS regression does not identify a statistically significant
+            linear relationship between median household income and total
+            consumer spending (R-squared = 0.001, p = 0.443).
+            Household income alone explains very little of the variation
+            in municipal consumer spending.
         </p>
     </section>
 
@@ -172,15 +165,16 @@
         <h2>Map 2: Weekend and Out-of-State Spending Patterns</h2>
 
         <p>
-            This map explores the geographic distribution of weekend
-            spending and the share of customers originating outside
-            New Jersey. It highlights differences in spending patterns
-            and visitor composition across municipalities.
+            This map illustrates the geographic distribution of weekend
+            spending and the share of customers originating outside New Jersey.
+            It highlights differences in consumer activity and visitor
+            composition across municipalities.
         </p>
 
-        <img class="map-image"
-             src="map2_weekend_vs_outofstate.png"
-             alt="Map of weekend and out-of-state spending patterns">
+        <img
+            src="map2_weekend_vs_outofstate.png"
+            alt="Map 2: Weekend and Out-of-State Spending Patterns"
+            class="map-image">
     </section>
 
 
@@ -189,16 +183,17 @@
         <h2>Scatterplot 2: Out-of-State Customers and Weekend Spending</h2>
 
         <p>
-            This scatterplot examines the relationship between the
-            share of out-of-state customers and the share of weekend
-            spending across municipalities. It provides an additional
-            perspective on how visitor composition relates to
-            temporal spending patterns.
+            This scatterplot explores the relationship between the share
+            of out-of-state customers and the share of weekend spending
+            across New Jersey municipalities. It helps examine whether
+            municipalities with a greater proportion of visitors from
+            outside the state also exhibit higher weekend spending shares.
         </p>
 
-        <img class="map-image"
-             src="download%20(2).png"
-             alt="Scatterplot of out-of-state customer share and weekend spending share">
+        <img
+            src="download%20(2).png"
+            alt="Scatterplot 2: Out-of-State Customers and Weekend Spending"
+            class="map-image">
     </section>
 
 
@@ -207,22 +202,24 @@
         <h2>Interactive Map: Monthly Spending Patterns</h2>
 
         <p>
-            Explore monthly variations in consumer spending across
-            New Jersey municipalities throughout 2025. Use the month
-            slider to examine changes over time and select individual
-            municipalities to view spending totals, weekday and weekend
-            spending, and in-state and out-of-state customer statistics.
+            This interactive map presents monthly consumer spending patterns
+            across New Jersey municipalities from January through December
+            2025. Use the month slider to explore changes over time. Click
+            individual municipalities to view additional information,
+            including total spending, weekday and weekend spending, and
+            in-state and out-of-state customers.
         </p>
 
-        <iframe src="interactive_map.html"
-                title="Interactive New Jersey spending map">
+        <iframe
+            src="interactive_map.html"
+            title="Interactive Monthly Spending Map">
         </iframe>
 
         <p>
             <a class="map-link"
                href="interactive_map.html"
                target="_blank">
-                Open interactive map in a new window
+                Open the interactive map in a new window
             </a>
         </p>
     </section>
@@ -233,9 +230,20 @@
         <h2>Data Sources</h2>
 
         <ul>
-            <li>Dewey Data – Aggregated consumer spending data.</li>
-            <li>U.S. Census Bureau – American Community Survey socioeconomic data.</li>
-            <li>New Jersey municipal geographic boundaries.</li>
+            <li>
+                <strong>Dewey Data:</strong>
+                Aggregated consumer spending data for 2025.
+            </li>
+
+            <li>
+                <strong>U.S. Census Bureau:</strong>
+                American Community Survey socioeconomic data.
+            </li>
+
+            <li>
+                <strong>New Jersey Geographic Boundaries:</strong>
+                Municipal boundary data used for spatial analysis.
+            </li>
         </ul>
     </section>
 
