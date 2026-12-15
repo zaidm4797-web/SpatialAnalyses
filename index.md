@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Carrying the Tourism Economy: Out-of-State Visitors and Consumer Spending Across the New Jersey Shore</title>
 
     <style>
@@ -15,33 +16,10 @@
             line-height: 1.6;
         }
 
-        header {
-            background: #183b4e;
-            color: white;
-            text-align: center;
-            padding: 20px 20px;
-        }
-
-        header h1 {
-            font-size: 27px;
-            margin: 0 0 5px;
-        }
-
-        header h2 {
-            font-size: 15px;
-            font-weight: normal;
-            margin: 0 0 10px;
-        }
-
-        header p {
-            margin: 2px;
-            font-size: 12px;
-        }
-
         main {
             max-width: 1150px;
             margin: auto;
-            padding: 30px 20px;
+            padding: 35px 20px;
         }
 
         section {
@@ -53,6 +31,31 @@
 
         h2 {
             color: #183b4e;
+        }
+
+        .project-title {
+            color: #183b4e;
+            font-size: 30px;
+            margin: 0 0 5px;
+        }
+
+        .project-subtitle {
+            color: #526875;
+            font-size: 17px;
+            font-weight: normal;
+            margin: 0 0 10px;
+        }
+
+        .project-credit {
+            font-size: 13px;
+            color: #647780;
+            margin-bottom: 20px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #dce2e5;
+            margin: 20px 0;
         }
 
         .map-image {
@@ -85,18 +88,23 @@
 
 <body>
 
-<header>
-    <h1>Carrying the Tourism Economy</h1>
-
-    <h2>Out-of-State Visitors and Consumer Spending Across the New Jersey Shore</h2>
-
-    <p><strong>Muhammad Zaid</strong></p>
-    <p>Command-Line GIS | Dr. Will Payne</p>
-</header>
-
 <main>
 
     <section>
+        <h1 class="project-title">
+            Carrying the Tourism Economy
+        </h1>
+
+        <h2 class="project-subtitle">
+            Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
+        </h2>
+
+        <p class="project-credit">
+            Muhammad Zaid | Command-Line GIS | Dr. Will Payne
+        </p>
+
+        <hr>
+
         <h2>Project Overview</h2>
 
         <p>
@@ -225,6 +233,7 @@
 
 </body>
 </html>
+
 
 
 </body>
