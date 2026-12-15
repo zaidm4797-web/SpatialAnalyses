@@ -528,16 +528,12 @@ layout: null
 
         <p>
             Differences in geographic coverage, unmatched municipality
-            names, and missing observations may affect comparisons.
-            Municipalities without usable spending records are not
-            represented in the spending analysis.
+            names, and missing observations have potential affect on comparisons.
         </p>
 
         <p>
-            Additionally, the income regression identifies association,
-            not causation. Other factors, including business concentration,
-            population, commercial accessibility, and visitor activity,
-            may contribute to differences in municipal spending.
+            Additionally, there is more potential for insights into the data if we consider customers from NY, Delaware, and Pennsylvania as one cluster and the 
+            rest as another to see how much the latter spend time on the weekend compared to the other group. 
         </p>
     </section>
 
