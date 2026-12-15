@@ -93,8 +93,12 @@
     <!-- PROJECT TITLE AND OVERVIEW -->
     <section>
         <h1 class="project-title">
-            Carrying the Tourism Economy: Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
+            Carrying the Tourism Economy
         </h1>
+
+        <h2 class="project-subtitle">
+            Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
+        </h2>
 
         <p class="project-credit">
             Muhammad Zaid | Command-Line GIS | Dr. Will Payne
@@ -119,21 +123,24 @@
         </p>
     </section>
 
-    <!-- MAP 1 -->
+
+    <!-- MAP 1: STATIC MAP -->
     <section>
         <h2>Map 1: Household Income and Consumer Spending</h2>
 
         <p>
-            This map examines geographic differences in municipal
-            median household income and total consumer spending.
-            It provides a spatial overview of how economic conditions
-            and consumer activity vary across municipalities.
+            This map shows the geographic distribution of median
+            household income and total consumer spending across
+            New Jersey municipalities. It provides a spatial overview
+            of how economic conditions and consumer activity vary
+            across the state.
         </p>
 
         <img class="map-image"
              src="download.png"
-             alt="Median household income and consumer spending map">
+             alt="Map of household income and consumer spending">
     </section>
+
 
     <!-- SCATTERPLOT 1 -->
     <section>
@@ -159,7 +166,8 @@
         </p>
     </section>
 
-    <!-- MAP 2 -->
+
+    <!-- MAP 2: STATIC MAP -->
     <section>
         <h2>Map 2: Weekend and Out-of-State Spending Patterns</h2>
 
@@ -172,8 +180,9 @@
 
         <img class="map-image"
              src="map2_weekend_vs_outofstate.png"
-             alt="Weekend and out-of-state spending map">
+             alt="Map of weekend and out-of-state spending patterns">
     </section>
+
 
     <!-- SCATTERPLOT 2 -->
     <section>
@@ -191,6 +200,7 @@
              src="download%20(2).png"
              alt="Scatterplot of out-of-state customer share and weekend spending share">
     </section>
+
 
     <!-- INTERACTIVE MAP -->
     <section>
@@ -216,6 +226,7 @@
             </a>
         </p>
     </section>
+
 
     <!-- DATA SOURCES -->
     <section>
