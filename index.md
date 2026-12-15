@@ -137,8 +137,8 @@ layout: null
         </p>
 
         <img
-            src="map%201.png"
-            alt="Map 1: Household income and consumer spending"
+            <img src="./map1_income_vs_spending.png"
+            alt="Map 1: Household Income and Consumer Spending"
             class="map-image">
     </section>
 
