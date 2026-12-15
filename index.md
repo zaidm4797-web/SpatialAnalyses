@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Carrying the Tourism Economy: Out-of-State Visitors and Consumer Spending Across the New Jersey Shore</title>
+    <title>Carrying the Tourism Economy</title>
 
     <style>
         body {
@@ -90,14 +90,11 @@
 
 <main>
 
+    <!-- PROJECT TITLE AND OVERVIEW -->
     <section>
         <h1 class="project-title">
-            Carrying the Tourism Economy
+            Carrying the Tourism Economy: Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
         </h1>
-
-        <h2 class="project-subtitle">
-            Out-of-State Visitors and Consumer Spending Across the New Jersey Shore
-        </h2>
 
         <p class="project-credit">
             Muhammad Zaid | Command-Line GIS | Dr. Will Payne
@@ -122,6 +119,7 @@
         </p>
     </section>
 
+    <!-- MAP 1 -->
     <section>
         <h2>Map 1: Household Income and Consumer Spending</h2>
 
@@ -137,6 +135,7 @@
              alt="Median household income and consumer spending map">
     </section>
 
+    <!-- SCATTERPLOT 1 -->
     <section>
         <h2>Scatterplot 1: Household Income and Consumer Spending</h2>
 
@@ -160,6 +159,7 @@
         </p>
     </section>
 
+    <!-- MAP 2 -->
     <section>
         <h2>Map 2: Weekend and Out-of-State Spending Patterns</h2>
 
@@ -175,6 +175,7 @@
              alt="Weekend and out-of-state spending map">
     </section>
 
+    <!-- SCATTERPLOT 2 -->
     <section>
         <h2>Scatterplot 2: Out-of-State Customers and Weekend Spending</h2>
 
@@ -191,6 +192,7 @@
              alt="Scatterplot of out-of-state customer share and weekend spending share">
     </section>
 
+    <!-- INTERACTIVE MAP -->
     <section>
         <h2>Interactive Map: Monthly Spending Patterns</h2>
 
@@ -215,6 +217,7 @@
         </p>
     </section>
 
+    <!-- DATA SOURCES -->
     <section>
         <h2>Data Sources</h2>
 
@@ -233,6 +236,7 @@
 
 </body>
 </html>
+
 
 
 
